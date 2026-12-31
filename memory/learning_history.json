@@ -3839,9 +3839,14 @@
       "topic": "味觉的科学",
       "date": "2026-12-31T13:51:23.871153",
       "diary_file": "/home/runner/work/ai-learner/ai-learner/diary/2026-12-31_2151_味觉的科学.md"
+    },
+    {
+      "topic": "量子计算与量子纠缠",
+      "date": "2026-12-31T20:21:01.828419",
+      "diary_file": "/home/runner/work/ai-learner/ai-learner/diary/2027-01-01_0421_量子计算与量子纠缠.md"
     }
   ],
-  "total_entries": 768,
+  "total_entries": 769,
   "created_at": "2026-04-18T00:00:00+08:00",
-  "last_learning": "2026-12-31T13:51:23.871153"
+  "last_learning": "2026-12-31T20:21:01.828419"
 }
